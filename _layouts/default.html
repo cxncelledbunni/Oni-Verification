@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+<head>
+
+  <!-- 「 鬼 」 ONI VERIFICATION™ -->
+  <!-- Official Bunnie Customs™ Legal Documentation -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#800020">
+
+  <meta name="description"
+        content="{{ page.description | default: site.description | escape }}">
+
+  <meta name="author"
+        content="{{ site.author | escape }}">
+
+  <title>
+    {% if page.title == site.title %}
+      {{ site.title | escape }}
+    {% else %}
+      {{ page.title | escape }} | {{ site.title | escape }}
+    {% endif %}
+  </title>
+
+  <!-- 「 色 」 Website Styling -->
+
+  <link rel="stylesheet"
+        href="{{ '/assets/css/style.css' | relative_url }}">
+
+  <style>
+    :root {
+      --primary: {{ site.colors.primary }};
+      --secondary: {{ site.colors.secondary }};
+      --background: {{ site.colors.background }};
+      --surface: {{ site.colors.surface }};
+      --snow-white: {{ site.colors.snow_white }};
+      --silver: {{ site.colors.silver }};
+      --accent: {{ site.colors.accent }};
+      --border: {{ site.colors.border }};
+      --muted: {{ site.colors.muted }};
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- 「 背景 」 Decorative Background -->
+
+  <div class="site-background" aria-hidden="true">
+    <div class="blood-moon"></div>
+    <div class="background-glow"></div>
+    <div class="background-overlay"></div>
+  </div>
+
+  <a class="skip-link" href="#main-content">
+    Skip to content
+  </a>
+
+  <!-- 「 門 」 Official Website Header -->
+
+  <header class="site-header">
+
+    <div class="header-container">
+
+      <a class="brand"
+         href="{{ '/' | relative_url }}"
+         aria-label="Oni Verification homepage">
+
+        <div class="brand-symbol" aria-hidden="true">
+          鬼
+        </div>
+
+        <div class="brand-identity">
+
+          <span class="brand-name">
+            {{ site.brand.name | escape }}
+          </span>
+
+          <span class="brand-organization">
+            {{ site.brand.organization | escape }}
+          </span>
+
+        </div>
+
+      </a>
+
+      <nav class="main-navigation"
+           aria-label="Main navigation">
+
+        {% for item in site.navigation %}
+
+          <a href="{{ item.url | relative_url }}"
+             class="nav-link{% if page.url == item.url or page.url == '/index.html' and item.url == '/' %} active{% endif %}"
+             {% if page.url == item.url or page.url == '/index.html' and item.url == '/' %}
+             aria-current="page"
+             {% endif %}>
+
+            <span class="nav-kanji"
+                  aria-hidden="true">
+              {{ item.kanji }}
+            </span>
+
+            <span class="nav-title">
+              {{ item.title | escape }}
+            </span>
+
+          </a>
+
+        {% endfor %}
+
+      </nav>
+
+    </div>
+
+    <div class="header-decoration"
+         aria-hidden="true"></div>
+
+  </header>
+
+  <!-- 「 白鬼 」 Luxury Hero Section -->
+
+  <section class="site-hero"
+           aria-label="Oni Verification identity">
+
+    <div class="hero-container">
+
+      <div class="hero-emblem"
+           aria-hidden="true">
+
+        <span class="emblem-wing left-wing"></span>
+
+        <span class="emblem-kanji">
+          白鬼
+        </span>
+
+        <span class="emblem-wing right-wing"></span>
+
+      </div>
+
+      <div class="hero-eyebrow">
+        OFFICIAL APPLICATION DOCUMENTATION
+      </div>
+
+      <p class="hero-title">
+        {{ site.brand.name | escape }}
+      </p>
+
+      <p class="hero-tagline">
+        {{ site.brand.tagline | escape }}
+      </p>
+
+      <div class="hero-divider"
+           aria-hidden="true">
+
+        <span></span>
+        <b>桜</b>
+        <span></span>
+
+      </div>
+
+      <p class="hero-japanese" lang="ja">
+        {{ site.brand.japanese }}
+      </p>
+
+      <p class="hero-subtitle">
+        {{ site.brand.subtitle | escape }}
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- 「 法 」 Main Documentation Area -->
+
+  <main id="main-content"
+        class="main-content"
+        tabindex="-1">
+
+    <div class="content-container">
+
+      <div class="document-frame">
+
+        <!-- Decorative Corner Details -->
+
+        <span class="frame-corner top-left"
+              aria-hidden="true"></span>
+
+        <span class="frame-corner top-right"
+              aria-hidden="true"></span>
+
+        <span class="frame-corner bottom-left"
+              aria-hidden="true"></span>
+
+        <span class="frame-corner bottom-right"
+              aria-hidden="true"></span>
+
+        <!-- Documentation Navigation -->
+
+        <div class="document-breadcrumb">
+
+          <a href="{{ '/' | relative_url }}">
+            「 門 」Home
+          </a>
+
+          {% unless page.url == '/' or page.url == '/index.html' %}
+
+            <span aria-hidden="true">/</span>
+
+            <span aria-current="page">
+              {{ page.title | escape }}
+            </span>
+
+          {% endunless %}
+
+        </div>
+
+        <!-- 「 書 」 Markdown Page Content -->
+
+        <article class="legal-document">
+
+          {{ content }}
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- 「 連 」 Official Resources -->
+
+  <section class="official-resources"
+           aria-labelledby="resources-title">
+
+    <div class="resources-container">
+
+      <div class="section-heading">
+
+        <span class="section-kanji"
+              aria-hidden="true">
+          連
+        </span>
+
+        <h2 id="resources-title">
+          Official Resources
+        </h2>
+
+        <p>
+          Authorized platforms and community information.
+        </p>
+
+      </div>
+
+      <div class="resource-grid">
+
+        <a class="resource-card"
+           href="{{ site.official_links.website }}">
+
+          <span class="resource-symbol"
+                aria-hidden="true">
+            商
+          </span>
+
+          <span class="resource-title">
+            Bunnie Customs
+          </span>
+
+          <span class="resource-description">
+            Official Storefront
+          </span>
+
+        </a>
+
+        <a class="resource-card"
+           href="{{ site.official_links.discord }}">
+
+          <span class="resource-symbol"
+                aria-hidden="true">
+            門
+          </span>
+
+          <span class="resource-title">
+            Discord Community
+          </span>
+
+          <span class="resource-description">
+            Official Community Invitation
+          </span>
+
+        </a>
+
+        <a class="resource-card"
+           href="{{ site.official_links.discord_support }}">
+
+          <span class="resource-symbol"
+                aria-hidden="true">
+            守
+          </span>
+
+          <span class="resource-title">
+            Discord Support
+          </span>
+
+          <span class="resource-description">
+            Platform Assistance
+          </span>
+
+        </a>
+
+        <a class="resource-card"
+           href="{{ site.official_links.vaultcord }}">
+
+          <span class="resource-symbol"
+                aria-hidden="true">
+            鍵
+          </span>
+
+          <span class="resource-title">
+            VaultCord
+          </span>
+
+          <span class="resource-description">
+            Verification Provider
+          </span>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- 「 白桜 」 Official Website Footer -->
+
+  <footer class="site-footer">
+
+    <div class="footer-decoration"
+         aria-hidden="true"></div>
+
+    <div class="footer-container">
+
+      <div class="footer-emblem"
+           aria-hidden="true">
+        鬼
+      </div>
+
+      <div class="footer-brand">
+        {{ site.brand.name | escape }}
+      </div>
+
+      <p class="footer-tagline">
+        {{ site.brand.footer | escape }}
+      </p>
+
+      <nav class="footer-navigation"
+           aria-label="Legal documentation">
+
+        {% for item in site.navigation %}
+
+          <a href="{{ item.url | relative_url }}">
+            {{ item.title | escape }}
+          </a>
+
+        {% endfor %}
+
+      </nav>
+
+      <div class="footer-disclaimer">
+
+        <p>
+          Independently operated by Bunnie Customs™.
+        </p>
+
+        <p>
+          Not affiliated with or endorsed by Discord.
+        </p>
+
+      </div>
+
+      <div class="footer-divider"
+           aria-hidden="true">
+
+        <span></span>
+        <b>白鬼</b>
+        <span></span>
+
+      </div>
+
+      <p class="footer-copyright">
+        {{ site.brand.copyright | escape }}
+        · All Rights Reserved.
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- 「 戻 」 Return to Top -->
+
+  <a class="back-to-top"
+     href="#"
+     aria-label="Return to top">
+
+    <span aria-hidden="true">↑</span>
+
+  </a>
+
+</body>
+
+</html>

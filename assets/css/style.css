@@ -1,4 +1,3 @@
-
 /* =========================================================
    「 鬼 」 ONI VERIFICATION™
    Official Bunnie Customs™ Legal Documentation
@@ -1291,6 +1290,50 @@ img {
 
     .legal-document tr {
         break-inside: avoid;
+    }
+
+}
+/* 「 十 」 GOTHIC CROSS CURSOR — ONI VERIFICATION™ */
+
+/* Relative to assets/css/style.css; cursor image lives in assets/. */
+@media (any-pointer: fine) and (any-hover: hover) {
+    html,
+    body {
+        cursor: url("../oni-gothic-cross-48.png") 24 24, auto;
+    }
+
+    a[href],
+    button:not(:disabled),
+    [role="button"]:not([aria-disabled="true"]),
+    input[type="button"]:not(:disabled),
+    input[type="submit"]:not(:disabled),
+    input[type="reset"]:not(:disabled),
+    input[type="checkbox"]:not(:disabled),
+    input[type="radio"]:not(:disabled),
+    select:not(:disabled),
+    summary,
+    .nav-link,
+    .resource-card,
+    .back-to-top {
+        cursor: url("../oni-gothic-cross-48.png") 24 24, pointer;
+    }
+
+    /* Preserve familiar editing and unavailable-control indicators. */
+    input:not([type]),
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="search"],
+    input[type="tel"],
+    input[type="url"],
+    textarea,
+    [contenteditable="true"] {
+        cursor: text;
+    }
+
+    :disabled,
+    [aria-disabled="true"] {
+        cursor: not-allowed;
     }
 }
 

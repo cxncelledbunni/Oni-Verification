@@ -1,0 +1,105 @@
+
+# =====================================================
+# 「 鬼 」 ONI VERIFICATION™
+# Official Bunnie Customs™ Legal Documentation
+# =====================================================
+
+# 「 桜 」 Website Identity
+
+title: "Oni Verification™"
+description: "Official legal documentation, privacy resources and security information for Oni Verification by Bunnie Customs™."
+author: "Bunnie Customs™"
+lang: en-US
+baseurl: "/Oni-Verification"
+
+# 「 鬼 」 Application Branding
+
+brand:
+  name: "Oni Verification™"
+  organization: "Bunnie Customs™"
+  tagline: "The Oni Guards the Gates."
+  japanese: "白鬼・守護・信頼・名誉"
+  subtitle: "Protection • Trust • Honor"
+  copyright: "© 2026 Bunnie Customs™"
+  footer: "Protected by the Oni. Distinguished by Integrity."
+
+# 「 色 」 Japanese Luxury Color Palette
+
+colors:
+  primary: "#800020"
+  secondary: "#45000D"
+  background: "#080808"
+  surface: "#121212"
+  snow_white: "#FFFAFA"
+  silver: "#C0C0C0"
+  accent: "#A50021"
+  border: "#420019"
+  muted: "#A6A6A6"
+
+# 「 書 」 Markdown Configuration
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# 「 門 」 Website Navigation
+
+navigation:
+  - title: "Home"
+    kanji: "門"
+    url: "/"
+
+  - title: "Terms of Service"
+    kanji: "契"
+    url: "/terms-of-service.html"
+
+  - title: "Privacy Policy"
+    kanji: "秘"
+    url: "/privacy-policy.html"
+
+  - title: "Data Deletion"
+    kanji: "消"
+    url: "/data-deletion.html"
+
+# 「 連 」 Official External Resources
+
+official_links:
+  website: "https://bunniecustoms.mysellauth.com/"
+  discord: "https://discord.gg/BunnieCustoms"
+  discord_terms: "https://discord.com/terms"
+  discord_privacy: "https://discord.com/privacy"
+  discord_support: "https://support.discord.com/"
+  vaultcord: "https://vaultcord.com/"
+
+# 「 設 」 Default Page Configuration
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# 「 守 」 Build Configuration
+
+encoding: UTF-8
+timezone: America/New_York
+future: false
+
+# 「 秘 」 Excluded Repository Files
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - LICENSE
+  - CHANGELOG.md
+
+# =====================================================
+# 「 白鬼 」 Protected by the Oni.
+# © 2026 Bunnie Customs™
+# =====================================================

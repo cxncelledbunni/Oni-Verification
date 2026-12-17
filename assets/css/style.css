@@ -1,0 +1,1304 @@
+
+/* =========================================================
+   「 鬼 」 ONI VERIFICATION™
+   Official Bunnie Customs™ Legal Documentation
+   Japanese Imperial Luxury Theme
+   ========================================================= */
+
+/* 「 色 」 ROOT CONFIGURATION */
+
+:root {
+    --primary: #800020;
+    --secondary: #45000d;
+    --background: #080808;
+    --surface: #121212;
+    --snow-white: #fffafa;
+    --silver: #c0c0c0;
+    --accent: #a50021;
+    --border: #420019;
+    --muted: #a6a6a6;
+
+    --font-body: "Segoe UI", "Noto Sans JP",
+        "Yu Gothic", Arial, sans-serif;
+
+    --font-luxury: "Baskerville", "Palatino Linotype",
+        "Yu Mincho", Georgia, serif;
+
+    --gradient-silver: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #e6e6e6 38%,
+        #a5a5a5 65%,
+        #fffafa 100%
+    );
+
+    --gradient-crimson: linear-gradient(
+        135deg,
+        #45000d,
+        #800020,
+        #a50021,
+        #45000d
+    );
+
+    --shadow-luxury:
+        0 18px 65px rgba(0, 0, 0, 0.65);
+
+    --transition: 220ms ease;
+}
+
+/* 「 基 」 GLOBAL RESET */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+    color-scheme: dark;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.85;
+    color: var(--snow-white);
+    background: var(--background);
+    overflow-x: hidden;
+    isolation: isolate;
+    -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+a {
+    color: #ffa8ba;
+    text-decoration: none;
+    transition:
+        color var(--transition),
+        background var(--transition),
+        border-color var(--transition);
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+a:focus-visible {
+    outline: 2px solid #fffafa;
+    outline-offset: 5px;
+    border-radius: 3px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* 「 背景 」 ATMOSPHERIC BACKGROUND */
+
+.site-background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 8%,
+            rgba(128, 0, 32, 0.28),
+            transparent 55%
+        ),
+        linear-gradient(
+            180deg,
+            #150509 0%,
+            #080808 48%,
+            #100408 100%
+        );
+}
+
+.blood-moon {
+    position: absolute;
+    top: 105px;
+    left: 50%;
+    width: clamp(230px, 34vw, 430px);
+    aspect-ratio: 1;
+    transform: translateX(-50%);
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle at 28% 35%,
+            rgba(45, 0, 5, 0.42),
+            transparent 24%
+        ),
+        radial-gradient(
+            circle at 70% 62%,
+            rgba(60, 0, 8, 0.65),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 40% 35%,
+            #c13247 0%,
+            #a00020 30%,
+            #650012 65%,
+            #260006 100%
+        );
+
+    border: 1px solid rgba(220, 75, 95, 0.35);
+
+    box-shadow:
+        0 0 45px rgba(165, 0, 33, 0.35),
+        0 0 130px rgba(128, 0, 32, 0.3),
+        inset -20px -20px 55px rgba(0, 0, 0, 0.55);
+
+    opacity: 0.65;
+}
+
+.background-glow {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 0% 50%,
+            rgba(128, 0, 32, 0.12),
+            transparent 42%
+        ),
+        radial-gradient(
+            ellipse at 100% 70%,
+            rgba(128, 0, 32, 0.1),
+            transparent 42%
+        );
+}
+
+.background-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.08),
+        rgba(8, 8, 8, 0.7) 65%,
+        #080808
+    );
+}
+
+/* 「 門 」 WEBSITE HEADER */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: rgba(8, 8, 8, 0.94);
+    border-bottom: 1px solid var(--border);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+.header-container {
+    max-width: 1440px;
+    min-height: 84px;
+    margin: 0 auto;
+    padding: 16px 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.header-decoration,
+.footer-decoration {
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #45000d,
+        #c0c0c0,
+        #800020,
+        transparent
+    );
+}
+
+/* 「 印 」 BRAND IDENTITY */
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+    color: var(--snow-white);
+}
+
+.brand-symbol {
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+
+    font-family: var(--font-luxury);
+    font-size: 27px;
+    color: #ffffff;
+
+    background: linear-gradient(
+        145deg,
+        #33000d,
+        #080808
+    );
+
+    border: 1px solid #9f6876;
+    border-radius: 8px;
+
+    box-shadow:
+        inset 0 0 18px rgba(128, 0, 32, 0.4),
+        0 0 18px rgba(128, 0, 32, 0.18);
+}
+
+.brand-identity {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.brand-name {
+    font-family: var(--font-luxury);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.3;
+}
+
+.brand-organization {
+    color: var(--muted);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* 「 案 」 WEBSITE NAVIGATION */
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 14px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+
+    color: var(--silver);
+    font-size: 13px;
+    white-space: nowrap;
+
+    transition: all var(--transition);
+}
+
+.nav-kanji {
+    font-family: var(--font-luxury);
+    color: #e0a5b2;
+    font-size: 17px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffffff;
+    border-color: rgba(165, 0, 33, 0.5);
+    background: rgba(128, 0, 32, 0.16);
+}
+
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 20%;
+    right: 20%;
+    height: 1px;
+    background: #e6b9c3;
+    box-shadow: 0 0 8px #a50021;
+}
+
+/* 「 白鬼 」 LUXURY HERO SECTION */
+
+.site-hero {
+    position: relative;
+    padding: 85px 24px 65px;
+    text-align: center;
+}
+
+.hero-container {
+    max-width: 950px;
+    margin: 0 auto;
+    animation: reveal 650ms ease both;
+}
+
+.hero-emblem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.emblem-kanji {
+    display: grid;
+    place-items: center;
+    width: 100px;
+    height: 100px;
+
+    color: var(--snow-white);
+    font-family: var(--font-luxury);
+    font-size: 38px;
+
+    border: 1px solid rgba(255, 250, 250, 0.65);
+    outline: 1px solid rgba(128, 0, 32, 0.7);
+    outline-offset: 7px;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(128, 0, 32, 0.36),
+        rgba(8, 8, 8, 0.82)
+    );
+
+    box-shadow:
+        0 0 35px rgba(128, 0, 32, 0.5),
+        inset 0 0 25px rgba(0, 0, 0, 0.55);
+}
+
+.emblem-wing {
+    width: clamp(32px, 11vw, 120px);
+    height: 34px;
+    border-top: 1px solid #d5c9cc;
+    border-bottom: 1px solid #800020;
+    opacity: 0.85;
+}
+
+.left-wing {
+    border-radius: 0 100% 0 100%;
+    background: linear-gradient(
+        135deg,
+        #060606,
+        #3b111c,
+        #777777
+    );
+}
+
+.right-wing {
+    border-radius: 100% 0 100% 0;
+    background: linear-gradient(
+        135deg,
+        #777777,
+        #fffafa,
+        #b7b7b7
+    );
+}
+
+.hero-eyebrow {
+    margin-bottom: 16px;
+    color: #d2a8b3;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.hero-title {
+    margin: 0;
+
+    font-family: var(--font-luxury);
+    font-size: clamp(38px, 7vw, 84px);
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.2;
+    letter-spacing: -1px;
+
+    color: #fffafa;
+    background: var(--gradient-silver);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    filter: drop-shadow(
+        0 5px 12px rgba(0, 0, 0, 0.8)
+    );
+}
+
+.hero-tagline {
+    margin: 17px 0 24px;
+
+    font-family: var(--font-luxury);
+    font-size: clamp(17px, 2.5vw, 25px);
+    font-style: italic;
+    color: #f4dfe4;
+}
+
+.hero-divider,
+.footer-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin: 20px auto;
+}
+
+.hero-divider span,
+.footer-divider span {
+    width: 110px;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #9a6471
+    );
+}
+
+.hero-divider span:last-child,
+.footer-divider span:last-child {
+    transform: rotate(180deg);
+}
+
+.hero-divider b,
+.footer-divider b {
+    font-family: var(--font-luxury);
+    color: var(--snow-white);
+    font-weight: 400;
+    font-size: 21px;
+}
+
+.hero-japanese {
+    margin: 12px 0 5px;
+    font-family: var(--font-luxury);
+    font-size: 19px;
+    letter-spacing: 5px;
+}
+
+.hero-subtitle {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* 「 法 」 LEGAL DOCUMENT CONTAINER */
+
+.main-content {
+    padding: 0 24px 65px;
+}
+
+.content-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.document-frame {
+    position: relative;
+    padding: clamp(24px, 5vw, 65px);
+
+    background: linear-gradient(
+        145deg,
+        rgba(22, 18, 19, 0.96),
+        rgba(10, 10, 10, 0.98)
+    );
+
+    border: 1px solid rgba(155, 75, 95, 0.45);
+    border-radius: 7px;
+
+    box-shadow: var(--shadow-luxury);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+/* 「 飾 」 ORNAMENTAL CORNERS */
+
+.frame-corner {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border-color: #c7b4ba;
+    border-style: solid;
+    border-width: 0;
+    pointer-events: none;
+}
+
+.frame-corner.top-left {
+    top: 10px;
+    left: 10px;
+    border-top-width: 1px;
+    border-left-width: 1px;
+}
+
+.frame-corner.top-right {
+    top: 10px;
+    right: 10px;
+    border-top-width: 1px;
+    border-right-width: 1px;
+}
+
+.frame-corner.bottom-left {
+    bottom: 10px;
+    left: 10px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+}
+
+.frame-corner.bottom-right {
+    bottom: 10px;
+    right: 10px;
+    border-bottom-width: 1px;
+    border-right-width: 1px;
+}
+
+.document-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding-bottom: 20px;
+    margin-bottom: 35px;
+
+    border-bottom: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.document-breadcrumb a {
+    color: #e5c2cb;
+}
+
+/* 「 書 」 DOCUMENT TYPOGRAPHY */
+
+.legal-document {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: #dedade;
+}
+
+.legal-document h1,
+.legal-document h2,
+.legal-document h3,
+.legal-document h4 {
+    font-family: var(--font-luxury);
+    color: var(--snow-white);
+    line-height: 1.45;
+    letter-spacing: 0.25px;
+}
+
+.legal-document h1 {
+    margin: 0 0 22px;
+    font-size: clamp(25px, 4vw, 39px);
+    font-weight: 700;
+}
+
+.legal-document h2 {
+    margin: 40px 0 18px;
+    font-size: clamp(20px, 3vw, 26px);
+}
+
+.legal-document h3 {
+    margin: 26px 0 12px;
+    font-size: 19px;
+    color: #e9cbd3;
+}
+
+.legal-document h4 {
+    font-size: 16px;
+}
+
+.legal-document p {
+    margin: 12px 0 18px;
+}
+
+.legal-document strong {
+    color: #fffafa;
+    font-weight: 650;
+}
+
+.legal-document em {
+    color: #d5b8c0;
+}
+
+.legal-document a {
+    color: #ffa8ba;
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 168, 186, 0.4);
+    text-underline-offset: 4px;
+}
+
+.legal-document a:hover {
+    color: #ffffff;
+    text-decoration-color: #ffffff;
+}
+
+.legal-document hr {
+    height: 1px;
+    border: none;
+    margin: 38px 0;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #45000d,
+        #97616e,
+        #45000d,
+        transparent
+    );
+}
+
+/* 「 順 」 ORDERED CONTENT */
+
+.legal-document ul,
+.legal-document ol {
+    padding-left: 24px;
+    margin: 15px 0 22px;
+}
+
+.legal-document li {
+    padding-left: 6px;
+    margin-bottom: 8px;
+}
+
+.legal-document li::marker {
+    color: #d5778d;
+}
+
+.legal-document blockquote {
+    margin: 25px 0;
+    padding: 18px 25px;
+
+    background: rgba(128, 0, 32, 0.1);
+    border-left: 2px solid #b04c64;
+    border-radius: 0 5px 5px 0;
+
+    color: #e2d4d8;
+}
+
+.legal-document blockquote p:last-child {
+    margin-bottom: 0;
+}
+
+/* 「 表 」 LEGAL INFORMATION TABLES */
+
+.legal-document table {
+    width: 100%;
+    margin: 24px 0;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.legal-document th,
+.legal-document td {
+    padding: 14px 16px;
+    text-align: left;
+    vertical-align: top;
+    border: 1px solid rgba(128, 0, 32, 0.38);
+}
+
+.legal-document th {
+    color: var(--snow-white);
+    background: linear-gradient(
+        135deg,
+        #35000c,
+        #210910
+    );
+    font-weight: 600;
+}
+
+.legal-document td {
+    background: rgba(255, 255, 255, 0.018);
+    color: #d9d4d7;
+}
+
+.legal-document tr:nth-child(even) td {
+    background: rgba(128, 0, 32, 0.055);
+}
+
+/* 「 記 」 INLINE CODE */
+
+.legal-document code {
+    padding: 3px 7px;
+    border-radius: 4px;
+    border: 1px solid rgba(128, 0, 32, 0.3);
+    background: #180c10;
+    color: #f1d8de;
+    font-size: 0.9em;
+}
+
+.legal-document pre {
+    overflow-x: auto;
+    padding: 18px;
+    background: #0c090a;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+.legal-document pre code {
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+/* 「 連 」 OFFICIAL RESOURCE DIRECTORY */
+
+.official-resources {
+    padding: 20px 24px 70px;
+}
+
+.resources-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-kanji {
+    color: #e2ccd2;
+    font-family: var(--font-luxury);
+    font-size: 28px;
+}
+
+.section-heading h2 {
+    margin: 6px 0;
+    color: var(--snow-white);
+    font-family: var(--font-luxury);
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.section-heading p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.resource-card {
+    position: relative;
+    min-width: 0;
+    padding: 25px 16px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #1b1014,
+        #0d0d0d
+    );
+
+    border: 1px solid rgba(128, 0, 32, 0.42);
+    border-radius: 6px;
+
+    color: var(--snow-white);
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.resource-card:hover {
+    transform: translateY(-4px);
+    border-color: #a76c7b;
+
+    box-shadow:
+        0 12px 32px rgba(0, 0, 0, 0.45),
+        0 0 18px rgba(128, 0, 32, 0.15);
+}
+
+.resource-symbol {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+
+    margin-bottom: 15px;
+    color: #fffafa;
+    font-family: var(--font-luxury);
+    font-size: 23px;
+
+    border: 1px solid #79515c;
+    border-radius: 50%;
+    background: rgba(128, 0, 32, 0.12);
+}
+
+.resource-title {
+    font-family: var(--font-luxury);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.resource-description {
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* 「 白桜 」 LUXURY WEBSITE FOOTER */
+
+.site-footer {
+    background: linear-gradient(
+        180deg,
+        #10080b,
+        #050505
+    );
+
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1100px;
+    padding: 45px 24px 35px;
+    margin: 0 auto;
+}
+
+.footer-emblem {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 18px;
+
+    display: grid;
+    place-items: center;
+
+    color: var(--snow-white);
+    font-size: 25px;
+    font-family: var(--font-luxury);
+
+    border: 1px solid #a26c7a;
+    border-radius: 50%;
+    background: #230610;
+}
+
+.footer-brand {
+    font-family: var(--font-luxury);
+    font-size: 29px;
+    font-weight: 600;
+    font-style: italic;
+    color: #fffafa;
+}
+
+.footer-tagline {
+    margin: 10px 0 22px;
+    color: #cfb2ba;
+    font-size: 13px;
+}
+
+.footer-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin-bottom: 25px;
+}
+
+.footer-navigation a {
+    color: var(--silver);
+    font-size: 12px;
+}
+
+.footer-navigation a:hover {
+    color: #ffffff;
+}
+
+.footer-disclaimer {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.footer-disclaimer p {
+    margin: 3px 0;
+}
+
+.footer-copyright {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.4px;
+}
+
+/* 「 戻 」 RETURN TO TOP */
+
+.back-to-top {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 50;
+
+    display: grid;
+    place-items: center;
+
+    width: 44px;
+    height: 44px;
+
+    border: 1px solid #9b6574;
+    border-radius: 6px;
+
+    background: rgba(30, 8, 14, 0.96);
+    color: #fffafa;
+    font-size: 20px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.45);
+}
+
+.back-to-top:hover {
+    background: var(--primary);
+    border-color: #fffafa;
+}
+
+/* 「 守 」 ACCESSIBILITY */
+
+.skip-link {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 1000;
+
+    padding: 10px 18px;
+    background: #fffafa;
+    color: #080808;
+    border-radius: 4px;
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+    color: #080808;
+}
+
+/* 「 動 」 SUBTLE REVEAL ANIMATION */
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 「 携 」 TABLET RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+    .header-container {
+        flex-direction: column;
+        gap: 14px;
+        padding: 18px 24px;
+    }
+
+    .main-navigation {
+        justify-content: center;
+    }
+
+    .resource-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    html {
+        scroll-padding-top: 170px;
+    }
+}
+
+/* 「 携帯 」 MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .site-header {
+        position: relative;
+    }
+
+    .header-container {
+        padding: 16px 12px;
+        gap: 16px;
+    }
+
+    .brand-symbol {
+        width: 43px;
+        height: 43px;
+        font-size: 23px;
+    }
+
+    .brand-name {
+        font-size: 17px;
+    }
+
+    .brand-organization {
+        font-size: 9px;
+    }
+
+    .main-navigation {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+    }
+
+    .nav-link {
+        justify-content: center;
+        padding: 9px 6px;
+        font-size: 11px;
+        border-color: rgba(128, 0, 32, 0.2);
+    }
+
+    .nav-kanji {
+        font-size: 14px;
+    }
+
+    .site-hero {
+        padding: 60px 16px 45px;
+    }
+
+    .blood-moon {
+        top: 180px;
+        width: 270px;
+        max-width: 80vw;
+    }
+
+    .emblem-kanji {
+        width: 75px;
+        height: 75px;
+        font-size: 29px;
+    }
+
+    .hero-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .hero-title {
+        font-size: clamp(31px, 8vw, 46px);
+    }
+
+    .hero-tagline {
+        font-size: 17px;
+    }
+
+    .hero-japanese {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+    }
+
+    .main-content {
+        padding: 0 12px 45px;
+    }
+
+    .document-frame {
+        padding: 24px 17px;
+    }
+
+    .document-breadcrumb {
+        margin-bottom: 25px;
+        font-size: 11px;
+    }
+
+    .legal-document h1 {
+        font-size: 25px;
+    }
+
+    .legal-document h2 {
+        margin-top: 30px;
+        font-size: 21px;
+    }
+
+    .legal-document h3 {
+        font-size: 18px;
+    }
+
+    .legal-document hr {
+        margin: 28px 0;
+    }
+
+    .legal-document table {
+        display: block;
+        overflow-x: auto;
+        font-size: 12px;
+    }
+
+    .legal-document th,
+    .legal-document td {
+        min-width: 115px;
+        padding: 11px;
+    }
+
+    .legal-document blockquote {
+        padding: 12px 16px;
+    }
+
+    .official-resources {
+        padding: 10px 12px 45px;
+    }
+
+    .resource-grid {
+        gap: 9px;
+    }
+
+    .resource-card {
+        padding: 18px 8px;
+    }
+
+    .resource-title {
+        font-size: 15px;
+    }
+
+    .resource-description {
+        font-size: 10px;
+    }
+
+    .footer-container {
+        padding: 35px 16px 65px;
+    }
+
+    .footer-brand {
+        font-size: 24px;
+    }
+
+    .back-to-top {
+        bottom: 14px;
+        right: 14px;
+        width: 38px;
+        height: 38px;
+    }
+
+    html {
+        scroll-padding-top: 20px;
+    }
+}
+
+/* 「 静 」 REDUCED MOTION SUPPORT */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* 「 印刷 」 PRINTABLE LEGAL DOCUMENTS */
+
+@media print {
+    :root {
+        color-scheme: light;
+    }
+
+    body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+    }
+
+    .site-background,
+    .site-header,
+    .site-hero,
+    .official-resources,
+    .site-footer,
+    .frame-corner,
+    .document-breadcrumb,
+    .back-to-top,
+    .skip-link {
+        display: none !important;
+    }
+
+    .main-content,
+    .content-container,
+    .document-frame {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+        margin: 0;
+        border: none;
+        background: #ffffff;
+        box-shadow: none;
+    }
+
+    .legal-document,
+    .legal-document h1,
+    .legal-document h2,
+    .legal-document h3,
+    .legal-document strong,
+    .legal-document em,
+    .legal-document p,
+    .legal-document li,
+    .legal-document td,
+    .legal-document th,
+    .legal-document blockquote {
+        color: #000000;
+        background: transparent;
+    }
+
+    .legal-document a {
+        color: #000000;
+        text-decoration: underline;
+    }
+
+    .legal-document th,
+    .legal-document td {
+        border-color: #aaaaaa;
+    }
+
+    .legal-document h2,
+    .legal-document h3 {
+        break-after: avoid;
+    }
+
+    .legal-document tr {
+        break-inside: avoid;
+    }
+}
+
+/* =========================================================
+   「 白鬼・守護・信頼・名誉 」
+
+   THE ONI GUARDS THE GATES.
+
+   © 2026 Bunnie Customs™
+   Protected by the Oni. Distinguished by Integrity.
+   ========================================================= */

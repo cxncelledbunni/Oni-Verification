@@ -313,17 +313,10 @@ Users are encouraged to review the current documentation periodically.
 For verification assistance, application concerns, security reports or questions regarding these Terms, please contact authorized Bunnie Customs management.
 
 **Organization:** Bunnie Customs™
-
 **Application:** Oni Verification™
-
-**Official Storefront:**
-https://bunniecustoms.mysellauth.com/
-
-**Official Discord Community:**
-https://discord.gg/BunnieCustoms
-
-**Application Support & Privacy Contact:**
-[INSERT PUBLIC SUPPORT EMAIL]
+**[Official Storefront](https://bunniecustoms.mysellauth.com/)**
+**[Official Discord Community](https://discord.gg/BunnieCustoms)**
+**[Application Support & Privacy Contact](mailto:cxncelledbunni@gmail.com)**
 
 Users who cannot access the Discord community should utilize the published support contact.
 

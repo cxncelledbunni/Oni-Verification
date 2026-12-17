@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: Data Deletion & Privacy Requests

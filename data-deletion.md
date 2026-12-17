@@ -2,10 +2,10 @@
 ---
 layout: default
 title: Data Deletion & Privacy Requests
-description: Official data deletion, authorization revocation and privacy request procedures for Oni Verification by Bunnie Customs.
+description: Official information deletion, authorization revocation and privacy request procedures for Oni Verification.
 ---
 
-<div align="center">
+<div align="center" markdown="1">
 
 # 「 消 」𝐎𝐍𝐈 𝐕𝐄𝐑𝐈𝐅𝐈𝐂𝐀𝐓𝐈𝐎𝐍™
 
@@ -29,62 +29,57 @@ description: Official data deletion, authorization revocation and privacy reques
 
 Welcome to the official Data Deletion and Privacy Request Center of Oni Verification™, independently operated by Bunnie Customs™.
 
-This department provides individuals with information regarding the management, correction and removal of personal information associated with our verification application.
+This department provides individuals with a dedicated process for managing, correcting and requesting removal of information associated with our verification application.
 
-We recognize the importance of individual privacy and responsible information management.
-
-Individuals may submit legitimate privacy requests regardless of their current membership, verification status or disciplinary standing within our Discord community.
+Privacy requests are available regardless of current community membership, verification status or disciplinary standing.
 
 ---
 
-## 「 権 」II. Your Information & Privacy Rights
+## 「 権 」II. Your Privacy Rights
 
 Subject to applicable laws and platform requirements, individuals may request:
 
-- Access to personal information associated with their account.
-- Correction of inaccurate or outdated information.
-- Deletion of retained personal information.
+- Access to retained personal information.
+- Correction of inaccurate information.
+- Deletion of eligible information.
 - Withdrawal of applicable consent.
 - Restriction of certain processing activities.
-- Information concerning applicable third-party disclosures.
-- Revocation of Discord application authorization.
-- Review of an unresolved privacy request.
+- Information regarding applicable disclosures.
+- Review of unresolved privacy requests.
 
-Privacy requests are handled independently from commercial purchases, membership privileges, partnership agreements and disciplinary appeals.
+Privacy requests remain independent from commercial purchases, membership privileges, partnerships and disciplinary appeals.
 
-Submitting a legitimate privacy request does not require the purchase of any Bunnie Customs service.
+No payment is required for ordinary Oni Verification privacy requests.
 
 ---
 
-## 「 許 」III. Revoking Discord Authorization
+## 「 許 」III. Revoke Discord Authorization
 
-Individuals who no longer wish to authorize Oni Verification may revoke application access through their Discord account settings.
+Individuals wishing to discontinue application authorization may follow these steps.
 
 ### 「 壱 」Open Discord
 
-Sign into the Discord account previously associated with your verification.
+Sign into the account associated with your verification.
 
-### 「 弐 」Access User Settings
+### 「 弐 」User Settings
 
-Select the User Settings icon within Discord.
+Open your Discord account settings.
 
-### 「 参 」Locate Authorized Apps
+### 「 参 」Authorized Apps
 
-Navigate to the Authorized Apps section of your account settings.
+Navigate to the Authorized Apps section.
 
-### 「 肆 」Locate Oni Verification
+### 「 肆 」Locate the Application
 
-Identify Oni Verification or the corresponding application used during your verification procedure.
+Identify Oni Verification or the corresponding authorization used during verification.
 
-### 「 伍 」Revoke Authorization
+### 「 伍 」Deauthorize
 
-Select Deauthorize and complete any applicable confirmation prompts.
+Select Deauthorize and complete the confirmation procedure.
 
-Revoking authorization prevents continued access through the revoked application authorization.
+Revoking authorization prevents further use of the revoked authorization.
 
-However, this action does not necessarily remove information previously stored by Bunnie Customs or its verification providers.
-
-A separate deletion request may be submitted to address retained information.
+Previously retained information may require a separate deletion request.
 
 [Discord Support](https://support.discord.com/)
 
@@ -92,60 +87,53 @@ A separate deletion request may be submitted to address retained information.
 
 ## 「 連 」IV. VaultCord Information Removal
 
-Oni Verification is intended to utilize VaultCord as its third-party verification provider.
-
-VaultCord maintains separate privacy procedures for information processed through its infrastructure.
+VaultCord maintains privacy procedures for information processed through its verification infrastructure.
 
 ### Member Privacy Opt-Out
 
-Members wishing to remove their IP address and email information from VaultCord may access its designated privacy opt-out page.
+Individuals wishing to remove retained IP address and email information from VaultCord may utilize its designated opt-out service.
 
-[Access VaultCord Privacy Opt-Out](https://dash.vaultcord.com/opt-out)
+[Access VaultCord Member Privacy Opt-Out](https://dash.vaultcord.com/opt-out)
 
-Follow the instructions displayed by VaultCord to complete the applicable request.
+Follow the applicable instructions displayed by the provider.
 
-This procedure addresses the information covered by VaultCord's member opt-out service. It should not be assumed to delete every verification record or authorization credential.
+This procedure concerns information covered by the opt-out service and does not independently establish deletion of every verification record or authorization credential.
 
-For additional information or broader deletion requests, review VaultCord's official Privacy Policy.
+### Additional Provider Requests
+
+For requests beyond the scope of the member opt-out service, please review VaultCord's official Privacy Policy and contact procedures.
 
 [VaultCord Privacy Policy](https://vaultcord.com/privacy-policy)
 
-Bunnie Customs will also address deletion obligations for information processed by providers on its behalf.
+Bunnie Customs remains responsible for addressing applicable deletion obligations for information processed on its behalf.
 
 ---
 
-## 「 記 」V. Submitting a Data Deletion Request
+## 「 記 」V. Submit a Privacy Request
 
-Individuals wishing to request deletion of information associated with Oni Verification may contact our designated application administrator.
+Requests concerning Oni Verification may be submitted directly to our designated privacy administrator.
 
-**Privacy & Support Email:**
+**Official Privacy & Support Email:**
 
-[INSERT PUBLIC SUPPORT EMAIL]
+[cxncelledbunni@gmail.com](mailto:cxncelledbunni@gmail.com)
 
-### Recommended Email Subject
+### Available Request Categories
 
-Oni Verification — Data Deletion Request
+[Request Data Deletion](mailto:cxncelledbunni@gmail.com?subject=Oni%20Verification%20-%20Data%20Deletion%20Request)
 
-### Information Required
+[Request Data Access](mailto:cxncelledbunni@gmail.com?subject=Oni%20Verification%20-%20Data%20Access%20Request)
 
-Please provide sufficient information to identify the relevant verification records:
+[Request Information Correction](mailto:cxncelledbunni@gmail.com?subject=Oni%20Verification%20-%20Information%20Correction)
 
-- Discord username.
-- Discord User ID.
-- Approximate verification date, if known.
-- Description of the requested deletion.
-- Preferred contact method.
-- Additional relevant information, if applicable.
+[Report a Privacy Concern](mailto:cxncelledbunni@gmail.com?subject=Oni%20Verification%20-%20Privacy%20Concern)
 
-Only provide information reasonably necessary to identify your account and process your request.
-
-Requests must not include passwords, account tokens, authentication codes or unrelated sensitive information.
+Active Discord community membership is not required.
 
 ---
 
 ## 「 書 」VI. Privacy Request Template
 
-The following template may be used when contacting our designated privacy administrator.
+Please include sufficient information to identify your request.
 
 > **Subject:** Oni Verification — Privacy Request
 >
@@ -153,127 +141,121 @@ The following template may be used when contacting our designated privacy admini
 >
 > **Discord User ID:**
 >
-> **Approximate Verification Date:**
+> **Approximate Verification Date, If Known:**
 >
 > **Request Type:**
 > Access / Correction / Deletion / Restriction / Other
 >
 > **Description of Request:**
 >
-> **Additional Information:**
+> **Additional Relevant Information:**
 >
 > I confirm that this request concerns my own information or information for which I am legally authorized to act.
 >
 > Please notify me once the request has been reviewed and processed.
 
-Individuals are not required to disclose their reasons for requesting deletion where such disclosure is not necessary.
+Individuals should provide only information reasonably necessary to identify their account and requested action.
+
+Reasons for requesting deletion are not required unless genuinely necessary to address a particular request.
 
 ---
 
-## 「 審 」VII. Request Processing Procedure
+## 「 審 」VII. Request Processing
 
-### 「 壱 」Request Receipt
+### 「 壱 」Receipt
 
-The submitted request will be received through the designated privacy contact and directed to authorized personnel.
+The request will be directed to authorized application management.
 
 ### 「 弐 」Identity Confirmation
 
-Reasonable and proportionate identity confirmation may be requested to prevent unauthorized access to or deletion of another individual's information.
+Reasonable and proportionate identity confirmation may be requested to protect against unauthorized information disclosure or deletion.
 
 ### 「 参 」Information Identification
 
-Authorized personnel will identify relevant information maintained within application records, verification logs and applicable third-party systems.
+Relevant information within verification records, administrative logs and applicable provider systems will be identified.
 
-### 「 肆 」Deletion & Correction
+### 「 肆 」Required Action
 
-Eligible information will be deleted or corrected promptly, subject to applicable legal and platform requirements.
+Eligible information will be deleted, corrected or otherwise addressed according to the request and applicable obligations.
 
-Where information is processed by a service provider on our behalf, appropriate instructions will be issued to address the request.
+Where information is processed by a provider on our behalf, appropriate deletion or correction instructions must be communicated.
 
 ### 「 伍 」Completion Notification
 
-The requester will receive confirmation of the action taken, including any information that cannot lawfully be deleted and the applicable reason.
-
-Additional clarification may be requested where necessary.
+The requester will receive information concerning the action taken and any applicable legal limitations.
 
 ---
 
-## 「 保 」VIII. Information Subject to Deletion
+## 「 保 」VIII. Information Eligible for Deletion
 
-Depending upon the information actually collected and retained, a deletion request may apply to:
+Depending upon the information actually retained, deletion requests may concern:
 
 - Discord account identification records.
+- Verification status information.
 - Verification timestamps.
-- Verification status records.
-- Stored application authorization information.
-- Technical verification records.
+- Application authorization information.
+- Security-related verification records.
+- Technical diagnostic information.
 - IP address information, where retained.
 - Email information, where collected.
-- CAPTCHA-related records.
 - Verification support correspondence.
 - Relevant administrative logs.
-- Other information associated with the application.
 
-Deletion applies to information within our control and information processed on our behalf, subject to applicable obligations.
-
-Requests concerning information independently controlled by Discord or another provider may also require contacting that provider directly.
+Information independently controlled by Discord or another service provider may require a separate request to that provider.
 
 ---
 
-## 「 法 」IX. Mandatory Retention Requirements
+## 「 法 」IX. Mandatory Retention
 
-Certain information may require temporary or continued retention when mandated by applicable laws or regulations.
+Information must not be retained beyond necessary and permitted purposes.
 
-Information retained under such requirements must remain limited to the legally required purpose and protected against unauthorized access.
+Where applicable law requires information to be retained, its use must remain restricted to that legal obligation.
 
-Discord API information must be deleted promptly when required by Discord's Developer Terms, including upon a valid user deletion request, unless applicable law requires retention.
+Discord API information must be promptly deleted when required under Discord's Developer Terms.
 
-Community security concerns or internal administrative preferences do not independently override these deletion obligations.
+Internal administrative preferences and community disciplinary records do not independently override applicable API data deletion requirements.
 
-Separate commercial transaction records may be governed by different lawful retention requirements and are not automatically removed through an Oni Verification deletion request.
+Separate commercial transaction information may remain subject to different lawful retention obligations.
 
-Where retention is required, the requester will be informed to the extent legally permitted.
-
-[Discord Developer Terms of Service](https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service)
+Individuals will be informed of applicable limitations where legally permitted.
 
 ---
 
 ## 「 時 」X. Processing Timeframes
 
-Privacy requests will be reviewed and addressed without unnecessary delay.
+Privacy requests will be addressed promptly and without unnecessary delay.
 
-Requests will be processed promptly in accordance with Discord's applicable developer obligations and relevant legal deadlines.
+Applicable legal deadlines and Discord developer obligations take precedence over internal administrative schedules.
 
-Where additional time is lawfully necessary due to the complexity of a request, identity confirmation or other permitted circumstances, the requester will be notified when required.
+Where additional time is lawfully necessary, the requester will be notified as required.
 
-No payment is required for ordinary Oni Verification privacy or data deletion requests.
+No ordinary privacy request requires payment.
 
 ---
 
 ## 「 門 」XI. Community Access Following Deletion
 
-Removing verification information or revoking application authorization may affect functionality that depends upon that information.
+Removing necessary verification information may affect functionality that depends upon that information.
 
-Individuals may need to complete a new verification procedure if they later request access requiring fresh verification.
+Individuals requesting renewed access may need to complete a new verification procedure.
 
-Data deletion does not independently:
+Data deletion does not automatically:
 
-- Delete the user's entire Discord account.
-- Reverse an existing community ban.
-- Cancel a commercial agreement.
+- Delete an individual's entire Discord account.
+- Reverse a community ban.
+- Restore administrative permissions.
+- Cancel an unrelated commercial agreement.
 - Issue a refund for a separate purchase.
-- Restore previously revoked community privileges.
-- Remove information independently controlled by unrelated services.
+- Restore previously revoked privileges.
+- Remove independently controlled third-party information.
 
-Any resulting access changes must be limited to legitimate verification requirements and must not be imposed as punishment for exercising privacy rights.
+Privacy requests must not be used as grounds for retaliation.
 
 ---
 
 ## 「 鍵 」XII. Security & Confidentiality
 
-Privacy-related requests must be handled through confidential and authorized communication channels.
-
-Bunnie Customs personnel will never request the following information to process an ordinary data deletion request:
+Bunnie Customs personnel will never request the following information to process an ordinary privacy request:
 
 - Discord passwords.
 - Discord account tokens.
@@ -283,40 +265,41 @@ Bunnie Customs personnel will never request the following information to process
 - Banking credentials.
 - Payment card information.
 
-Individuals must not publish private verification records within public Discord channels, GitHub issues or public repositories.
+Individuals must not publish private verification information through public Discord channels or GitHub issues.
 
-Any suspected unauthorized disclosure should be reported to the designated privacy administrator.
+All supporting information should be communicated through our designated confidential contact.
 
 ---
 
-## 「 裁 」XIII. Unresolved Requests & Review
+## 「 裁 」XIII. Unresolved Requests
 
-Individuals who believe their privacy request has been incorrectly denied, incompletely processed or otherwise mishandled may request further review.
+Individuals who believe a privacy request has been incorrectly denied or incompletely processed may request further consideration.
 
-Please contact our privacy administrator with the original request reference and a description of the unresolved concern.
+[Request Privacy Review](mailto:cxncelledbunni@gmail.com?subject=Oni%20Verification%20-%20Privacy%20Request%20Review)
 
-Where applicable, individuals may also contact the relevant privacy authority or utilize available platform reporting procedures.
+Please include the original request details and an explanation of the unresolved matter.
 
-Good-faith privacy inquiries, complaints and requests for review will not themselves be considered community misconduct.
+Individuals may also contact applicable privacy authorities or relevant platform support services.
+
+Good-faith privacy complaints do not constitute community misconduct.
 
 ---
 
 ## 「 終 」XIV. Application Discontinuation
 
-If Oni Verification permanently ceases operation or loses authorization to access Discord's API, the affected application activity will cease.
+If Oni Verification permanently ceases operation or loses authorized access to Discord's API, affected application activities must cease.
 
-Retained Discord API information will be addressed according to applicable developer obligations, including required deletion and appropriate instructions to service providers processing information on our behalf.
+Retained information must be addressed according to applicable legal and developer deletion obligations.
 
-Application information must not be transferred, retained or reused for the purpose of circumventing platform enforcement.
+Application information must not be transferred or reused for the purpose of circumventing platform enforcement.
 
 ---
 
-## 「 連 」XV. Third-Party Privacy Resources
+## 「 連 」XV. Official Privacy Resources
 
 ### Discord
 
 - [Privacy Policy](https://discord.com/privacy)
-- [Terms of Service](https://discord.com/terms)
 - [Discord Support](https://support.discord.com/)
 - [Developer Terms of Service](https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service)
 
@@ -330,45 +313,41 @@ Application information must not be transferred, retained or reused for the purp
 
 - [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-These resources provide additional information regarding privacy practices maintained by the respective service providers.
-
 ---
 
-## 「 案 」XVI. Official Privacy Contact
+## 「 案 」XVI. Official Contact Information
+
+**Organization:** Bunnie Customs™
 
 **Application:** Oni Verification™
 
-**Operating Organization:** Bunnie Customs™
-
 **Administration:** Authorized Executive Management
+
+**Official Privacy & Support Email:**
+
+[cxncelledbunni@gmail.com](mailto:cxncelledbunni@gmail.com)
 
 **Official Website:**
 
-https://bunniecustoms.mysellauth.com/
+[Visit Bunnie Customs](https://bunniecustoms.mysellauth.com/)
 
 **Official Discord Community:**
 
-https://discord.gg/BunnieCustoms
+[Join Bunnie Customs](https://discord.gg/BunnieCustoms)
 
-**Public Privacy & Support Email:**
-
-[INSERT PUBLIC SUPPORT EMAIL]
-
-Individuals who are unable to access our Discord community may contact the designated privacy email directly.
-
-All legitimate requests will be considered according to applicable privacy and platform requirements.
+Individuals who cannot access our Discord community may contact us directly through the official email address.
 
 ---
 
 ## 「 改 」XVII. Documentation Updates
 
-This documentation may be revised to reflect changes in our application configuration, information-processing procedures, third-party integrations and applicable privacy requirements.
+This document may be revised to reflect changes in application functionality, privacy procedures, third-party services or applicable obligations.
 
-The latest revision date will be displayed at the beginning of this page.
+The most recent revision date will be displayed at the beginning of this page.
 
 ---
 
-<div align="center">
+<div align="center" markdown="1">
 
 ⸻⸻「 白鬼 」⸻⸻
 

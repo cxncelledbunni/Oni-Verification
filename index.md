@@ -1,118 +1,4 @@
 
----
-layout: default
-title: Oni Verification™
-description: Official legal documentation and security information for Oni Verification by Bunnie Customs.
----
-
-<div align="center">
-
-# 「 鬼 」𝐎𝐍𝐈 𝐕𝐄𝐑𝐈𝐅𝐈𝐂𝐀𝐓𝐈𝐎𝐍™
-
-### 𝐓𝐡𝐞 𝐆𝐮𝐚𝐫𝐝𝐢𝐚𝐧 𝐨𝐟 𝐁𝐮𝐧𝐧𝐢𝐞 𝐂𝐮𝐬𝐭𝐨𝐦𝐬™
-
-**守護・信頼・名誉**
-
-*Protection • Trust • Honor*
-
-⸻⸻「 白鬼 」⸻⸻
-
-</div>
-
-## 「 門 」Welcome to the Oni Gateway
-
-Welcome to the official legal and security information center of Oni Verification™, an independently managed application established by Bunnie Customs™.
-
-Our application is designed to support controlled community access through CAPTCHA verification and authorized Discord integrations.
-
-This website provides users with access to our application policies, security information, privacy practices and data management procedures.
-
----
-
-## 「 法 」Official Legal Documentation
-
-### 「 契 」Terms of Service
-
-Review the conditions governing application usage, verification requirements, user responsibilities and authorized access.
-
-[Read Terms of Service](./terms-of-service.html)
-
-### 「 秘 」Privacy Policy
-
-Understand how information is collected, processed, retained and shared during the verification procedure.
-
-[Read Privacy Policy](./privacy-policy.html)
-
-### 「 消 」Data Deletion & Authorization Revocation
-
-Learn how to request deletion of personal information, revoke application authorization and exercise applicable privacy rights.
-
-[View Data Deletion Procedures](./data-deletion.html)
-
----
-
-## 「 守 」Security & Protection
-
-Oni Verification is intended to support the following community security functions:
-
-- CAPTCHA-based verification.
-- Authorized Discord account identification.
-- Controlled community access.
-- Verified-role assignment.
-- Prevention of automated account abuse.
-- Protection against unauthorized activity.
-
-Verification reduces certain security risks but does not guarantee complete protection against malicious activity.
-
----
-
-## 「 鍵 」Account Safety
-
-Your account security remains important throughout the verification process.
-
-- Never disclose your Discord password.
-- Never share account tokens or backup codes.
-- Review all requested authorization permissions.
-- Only follow official verification links.
-- Never download software or execute scripts to verify.
-- Report suspicious verification requests.
-
-Discord authorization should only be completed through Discord's official authorization interface.
-
----
-
-## 「 連 」Third-Party Integrations
-
-Oni Verification is intended to integrate with Discord and VaultCord for community verification purposes.
-
-Third-party services may process information according to their respective policies and configured functionality.
-
-Users are encouraged to review applicable third-party policies before granting authorization.
-
-Oni Verification is not officially affiliated with, sponsored by or endorsed by Discord.
-
----
-
-## 「 案 」Official Resources
-
-### Bunnie Customs™
-
-- [Official Storefront](https://bunniecustoms.mysellauth.com/)
-- [Official Discord Community](https://discord.gg/BunnieCustoms)
-
-### Discord
-
-- [Terms of Service](https://discord.com/terms)
-- [Privacy Policy](https://discord.com/privacy)
-- [Community Guidelines](https://discord.com/guidelines)
-- [Developer Policy](https://discord.com/developers/docs/policies-and-agreements/developer-policy)
-
-### Verification Provider
-
-- [VaultCord](https://vaultcord.com/)
-
----
-
 ## 「 権 」Application Administration
 
 | Information | Details |
@@ -123,12 +9,71 @@ Oni Verification is not officially affiliated with, sponsored by or endorsed by 
 | Classification | Community Security & Verification |
 | Distribution | Discord Application |
 | Documentation | Official Legal Information Center |
-
-For verification assistance, privacy inquiries or application-related concerns, contact authorized Bunnie Customs management through our official community.
+| Official Support | [cxncelledbunni@gmail.com](mailto:cxncelledbunni@gmail.com) |
 
 ---
 
-<div align="center">
+## 「 案 」Official Support & Assistance
+
+The Oni Verification Support Center provides dedicated assistance for individuals requiring verification support, technical assistance, legal information or privacy-related services.
+
+### 「 鍵 」Verification Assistance
+
+For unsuccessful verification attempts, authorization difficulties, CAPTCHA errors or verified-role assignment concerns.
+
+[Contact Verification Support](mailto:cxncelledbunni@gmail.com?subject=Oni%20Verification%20-%20Verification%20Assistance)
+
+### 「 秘 」Privacy & Information Requests
+
+For inquiries concerning personal information, application permissions, information processing or applicable privacy rights.
+
+[Submit a Privacy Request](mailto:cxncelledbunni@gmail.com?subject=Oni%20Verification%20-%20Privacy%20Request)
+
+### 「 消 」Data Deletion Requests
+
+For individuals requesting the removal of retained verification information or assistance with authorization revocation.
+
+[View Data Deletion Procedures](./data-deletion.html)
+
+[Submit a Data Deletion Request](mailto:cxncelledbunni@gmail.com?subject=Oni%20Verification%20-%20Data%20Deletion%20Request)
+
+### 「 守 」Security & Incident Reporting
+
+For suspected fraudulent verification links, unauthorized application activity, security vulnerabilities or potential information exposure.
+
+[Report a Security Concern](mailto:cxncelledbunni@gmail.com?subject=Oni%20Verification%20-%20Security%20Concern)
+
+### 「 契 」Legal & Policy Inquiries
+
+For clarification regarding application policies, user responsibilities, third-party integrations or applicable legal conditions.
+
+[Submit a Legal Inquiry](mailto:cxncelledbunni@gmail.com?subject=Oni%20Verification%20-%20Legal%20Inquiry)
+
+---
+
+## 「 連 」Official Communication
+
+**Official Support & Privacy Email:**
+
+[cxncelledbunni@gmail.com](mailto:cxncelledbunni@gmail.com)
+
+**Official Website:**
+
+[Visit Bunnie Customs™](https://bunniecustoms.mysellauth.com/)
+
+**Official Discord Community:**
+
+[Enter Bunnie Customs™](https://discord.gg/BunnieCustoms)
+
+Support and privacy requests remain accessible to current, former and unverified community members.
+
+Active Discord membership is not required to contact our administration.
+
+Never include passwords, account tokens, authentication codes or confidential credentials in your correspondence.
+
+---
+
+<div align="center" markdown="1">
 
 ⸻⸻「 白鬼 」⸻⸻
 
@@ -138,7 +83,10 @@ For verification assistance, privacy inquiries or application-related concerns, 
 
 **Protected by the Oni. Distinguished by Integrity.**
 
-© 2026 Bunnie Customs™  
+© 2026 Bunnie Customs™
+
 All Rights Reserved.
+
+[Homepage](./index.html) · [Terms of Service](./terms-of-service.html) · [Privacy Policy](./privacy-policy.html) · [Data Deletion](./data-deletion.html)
 
 </div>
